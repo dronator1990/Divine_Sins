@@ -1,8 +1,22 @@
 {
-  "itemGroup.magicnstuff": "Magic n Stuff",
+  "itemGroup.divine_sins": "Divine Sins",
 
-  "item.magicnstuff.greater_spell_slot_upgrade": "Greater Spell Slot Upgrade",
+  "spell.divine_sins.wrath": "Ira",
+  "spell.divine_sins.sloth": "Acedia",
+  "spell.divine_sins.gluttony": "Gula",
+  "spell.divine_sins.envy": "Invidia",
+  "spell.divine_sins.lust": "Luxuria",
+  "spell.divine_sins.pride": "Superbia",
+  "spell.divine_sins.greed": "Avaritia",
 
-  "item.magicnstuff.greater_mana_ring": "Greater Mana Ring",
-  "item.magicnstuff.superior_mana_ring": "Superior Mana Ring"
+  "spell.divine_sins.charity": "Charity",
+  "spell.divine_sins.Chastity": "Chastity",
+  "spell.divine_sins.diligence": "Diligence",
+  "spell.divine_sins.humility": "Humility",
+  "spell.divine_sins.kindness": "Kindness",
+  "spell.divine_sins.patience": "Patience",
+  "spell.divine_sins.temperance": "Temperance",
+
+  "effect.divine_sins.life_steal": "Life Steal",
+  "effect.divine_sins.life_steal.description": "Heals you for damage dealt to enemies"
 }

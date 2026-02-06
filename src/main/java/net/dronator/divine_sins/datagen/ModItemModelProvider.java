@@ -1,0 +1,16 @@
+package net.dronator.divine_sins.datagen;
+
+import net.dronator.divine_sins.DivineSins;
+import net.minecraft.data.PackOutput;
+import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+
+public class ModItemModelProvider extends ItemModelProvider {
+    public ModItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
+        super(output, DivineSins.MODID, existingFileHelper);
+    }
+
+    @Override
+    protected void registerModels() {
+    }
+}
