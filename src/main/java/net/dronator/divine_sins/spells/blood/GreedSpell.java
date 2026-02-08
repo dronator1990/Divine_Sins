@@ -62,12 +62,9 @@ public class GreedSpell extends AbstractSpell {
     }
 
     @Override
-    public Optional<SoundEvent> getCastStartSound() {
-        return Optional.of(SoundEvents.WITCH_DRINK);
-    }
-
-    @Override
     public void onCast(Level world, int spellLevel, LivingEntity entity, CastSource castSource, MagicData playerMagicData) {
+
+        entity.removeAllEffects();
 
         entity.addEffect(new MobEffectInstance(ModEffect.LIFE_STEAL, getDuration(spellLevel, entity), getAmplifier(spellLevel), false, false, true));
         entity.addEffect(new MobEffectInstance(MobEffects.DARKNESS, getDuration(spellLevel, entity), 0, false, false, false));

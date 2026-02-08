@@ -61,12 +61,9 @@ public class WrathSpell extends AbstractSpell {
     }
 
     @Override
-    public Optional<SoundEvent> getCastStartSound() {
-        return Optional.of(SoundEvents.WITHER_SPAWN);
-    }
-
-    @Override
     public void onCast(Level world, int spellLevel, LivingEntity entity, CastSource castSource, MagicData playerMagicData) {
+
+        entity.removeAllEffects();
 
         entity.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, getDuration(spellLevel, entity), getAmplifier(spellLevel), false, false, true));
         entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, getDuration(spellLevel, entity), 0, false, false, false));

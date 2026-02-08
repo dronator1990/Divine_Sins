@@ -23,14 +23,13 @@ public class ModSpellRegistry {
     /*
     public static final Supplier<AbstractSpell> LUST_SPELL = registerSpell(new LustSpell());
     public static final Supplier<AbstractSpell> PRIDE_SPELL = registerSpell(new PrideSpell());
-    public static final Supplier<AbstractSpell> SLOTH_SPELL = registerSpell(new SlothSpell());
-    */
+     */
+    //public static final Supplier<AbstractSpell> SLOTH_SPELL = registerSpell(new SlothSpell());
     public static final Supplier<AbstractSpell> WRATH_SPELL = registerSpell(new WrathSpell());
 
-    /*
+
     public static final Supplier<AbstractSpell> CHARITY_SPELL = registerSpell(new CharitySpell());
-    public static final Supplier<AbstractSpell> CHASTITY_SPELL = registerSpell(new ChastitySpell());
-    */
+    //public static final Supplier<AbstractSpell> CHASTITY_SPELL = registerSpell(new ChastitySpell());
     public static final Supplier<AbstractSpell> DILIGENCE_SPELL = registerSpell(new DiligenceSpell());
     /*
     public static final Supplier<AbstractSpell> HUMILITY_SPELL = registerSpell(new HumilitySpell());

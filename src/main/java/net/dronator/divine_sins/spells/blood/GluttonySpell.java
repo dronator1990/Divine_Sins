@@ -61,12 +61,9 @@ public class GluttonySpell extends AbstractSpell {
     }
 
     @Override
-    public Optional<SoundEvent> getCastStartSound() {
-        return Optional.of(SoundEvents.PLAYER_BURP);
-    }
-
-    @Override
     public void onCast(Level world, int spellLevel, LivingEntity entity, CastSource castSource, MagicData playerMagicData) {
+
+        entity.removeAllEffects();
 
         entity.addEffect(new MobEffectInstance(MobEffects.SATURATION, getDuration(spellLevel, entity), 0, false, false, true));
         entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, getDuration(spellLevel, entity), 2, false, false, false));
